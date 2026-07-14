@@ -65,10 +65,8 @@ awesome-ai-skills/
 ├── LICENSE                 # MIT License
 ├── skills.json             # The master registry file for Antigravity
 └── skills/                 # The main folder containing all skills
-    ├── mobile_onboarding_architect/
-    │   └── SKILL.md        # The skill instruction file
-    └── _template/
-        └── SKILL.md        # Template for creating new skills
+    └── mobile_onboarding_architect/ 
+        └── SKILL.md        # The skill instruction file
 ```
 
 ---
@@ -78,6 +76,7 @@ awesome-ai-skills/
 | Skill | Description |
 | :--- | :--- |
 | 📱 **[Mobile Onboarding Architect](skills/mobile_onboarding_architect/SKILL.md)** | Expert at designing highly engaging, frictionless, and premium mobile app onboarding flows. |
+| 🛡️ **[Strict TypeScript Architect](skills/typescript_strict_architect/SKILL.md)** | Forces the AI to write enterprise-grade, strictly typed TypeScript code without using `any`. |
 | ✨ *(Your skill here!)* | Submit a PR to add your custom skill. |
 
 ---
